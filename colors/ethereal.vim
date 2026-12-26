@@ -11,7 +11,8 @@ if exists('syntax_on')
   syntax reset
 endif
 let g:colors_name = 'ethereal'
- 
+
+
 " Palette 
 let s:bg           = '#060B1E' 
 let s:bg_1         = '#0c1229' " emacs bg-1 (statusline / subtle surface) 
@@ -71,7 +72,9 @@ call s:hi('StatusLineNC', s:comment,     s:bg,           'NONE')
 call s:hi('TabLine',      s:comment,     s:bg,           'NONE') 
 call s:hi('TabLineFill',  s:bg,          s:bg,           'NONE') 
 call s:hi('TabLineSel',   s:bg,          s:blue,         'bold') 
-call s:hi('Pmenu',        s:fg,          s:bg_1,       'NONE')
+" call s:hi('Pmenu',        s:fg,          s:bg_1,       'NONE')
+call s:hi('Pmenu',        s:fg,          s:bg,         'NONE')
+call s:hi('PmenuBorder',  s:blue,        s:bg,         'NONE')
 call s:hi('PmenuSel',     s:orange,      s:hover,      'bold')
 call s:hi('PmenuSbar',    s:bg_1,        s:bg_1,       'NONE')
 call s:hi('PmenuThumb',   s:bg_1,        s:bg_1,       'NONE')
